@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+fastapi
+uvicorn[standard]
+requests
+python-whois
+redis
+psycopg2-binary
+asyncpg
+sse-starlette
+boto3
